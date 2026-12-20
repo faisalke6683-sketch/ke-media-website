@@ -1,8 +1,8 @@
 // KE MEDIA website settings
 // Replace these placeholders with official business contact details before publishing.
 const KE_MEDIA_CONFIG = {
-  email: "YOUR_OFFICIAL_EMAIL@example.com",
-  whatsapp: "" // Add country code and number, digits only, e.g. 968XXXXXXXX
+  email: "YOUR_OFFICIAL_EMAIL kefaisalkuttiadi@gmail.com",
+  whatsapp: "" // Add country code and number, digits only, e.g. +96891615539
 };
 
 document.getElementById("year").textContent = new Date().getFullYear();
